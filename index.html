@@ -1,132 +1,323 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The personal portfolio of Nishan B.C., a student interested in science, technology, leadership and cricket.">
-    <title>Nishan B.C. | Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Nishan B.C., a student interested in science, technology, leadership, innovation and cricket.">
+  <meta name="theme-color" content="#08111f">
+  <title>Nishan B.C. | Student • Innovator • Leader</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
 
-    <header class="navbar">
-        <a href="#" class="logo">NISHAN<span>.</span></a>
+  <header class="header" id="top">
+    <nav class="navbar container">
+      <a class="logo" href="#home">NISHAN<span>.</span></a>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#projects">Projects</a>
-            <a href="#leadership">Leadership</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
 
-    <main>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-        <section class="hero">
-            <p class="eyebrow">PERSONAL PORTFOLIO</p>
+  <main>
+    <!-- HERO -->
+    <section class="hero container section" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span class="status-dot"></span> STUDENT PORTFOLIO · NEPAL</p>
 
-            <h1>Hello, I'm <span>Nishan B.C.</span></h1>
+        <h1>Hello, I'm<br><span class="gradient-text">Nishan B.C.</span></h1>
 
-            <h2>Learn. Innovate. Lead.</h2>
+        <h2 class="typing-line">
+          I'm a <span id="typing-text">Science Student</span><span class="cursor">|</span>
+        </h2>
 
-            <p class="intro">
-                A Science student exploring technology, innovation,
-                leadership and the world of cricket.
-            </p>
+        <p class="hero-description">
+          A curious student exploring science, technology, leadership and innovation.
+          Learning continuously, taking responsibility and building towards bigger goals.
+        </p>
 
-            <a href="#about" class="primary-button">Explore My Journey</a>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#about">Explore my portfolio <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
 
-            <p class="location">Nepal · Student · Lifelong Learner</p>
-        </section>
+        <div class="social-links hero-socials" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/nishan-bc-160337456" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/__nishann27/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/19oyqKW1mu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://github.com/nishanbc" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:xettrynishan27@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
 
-        <section id="about" class="section">
-            <p class="eyebrow">INTRODUCTION</p>
-            <h2>About Me</h2>
-
-            <p>
-                I'm Nishan B.C., a Class 11 Science student from Nepal.
-                I'm interested in understanding how science and technology
-                can help solve real-world problems.
-
-                Alongside academics, I enjoy taking leadership
-                responsibilities and developing my cricket skills,
-                particularly as a leg-spin bowler.
-
-                I'm currently focused on learning, building practical
-                projects and improving my abilities.
-            </p>
-        </section>
-
-        <section id="education" class="section">
-            <p class="eyebrow">ACADEMIC JOURNEY</p>
-            <h2>Education</h2>
-
-            <div class="info-card">
-                <h3>Class 11 – Science</h3>
-                <p>Currently studying</p>
-                <p>Academic interests: Mathematics, Physics,
-                Chemistry and Computer Science.</p>
+      <div class="hero-visual reveal">
+        <div class="portrait-frame">
+          <div class="portrait-decoration"></div>
+          <img src="assets/profile.jpg" alt="Portrait of Nishan B.C.">
+          <div class="portrait-caption">
+            <span class="caption-mark"></span>
+            <div>
+              <strong>Nishan B.C.</strong>
+              <small>Learning. Leading. Growing.</small>
             </div>
-        </section>
+          </div>
+        </div>
+        <div class="floating-tag tag-top"><i class="fa-solid fa-lightbulb"></i> Curious mind</div>
+        <div class="floating-tag tag-bottom"><i class="fa-solid fa-compass"></i> Future focused</div>
+      </div>
+    </section>
 
-        <section id="projects" class="section">
-            <p class="eyebrow">WHAT I'M BUILDING</p>
-            <h2>Projects & Innovation</h2>
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+        <p>A little about who I am, what I value and what I am working towards.</p>
+      </div>
 
-            <div class="info-card">
-                <h3>Projects coming soon</h3>
-                <p>
-                    I'm developing my technical skills and working
-                    towards building practical projects.
-                </p>
-            </div>
-        </section>
+      <div class="about-grid">
+        <article class="about-card glass-card reveal">
+          <div class="card-icon"><i class="fa-regular fa-user"></i></div>
+          <h3>Who I Am</h3>
+          <p>
+            I'm Nishan B.C., a Class 11 Science student from Nepalgunj, Nepal.
+            I enjoy learning, exploring ideas and taking on responsibilities.
+            My interests connect science, technology, leadership and sport.
+          </p>
+        </article>
 
-        <section id="leadership" class="section">
-            <p class="eyebrow">BEYOND ACADEMICS</p>
-            <h2>Leadership & Sports</h2>
+        <article class="about-card glass-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>My Direction</h3>
+          <p>
+            I want to develop strong knowledge, practical skills and meaningful
+            experience. I am interested in using technology and creative thinking
+            to understand problems and build useful solutions.
+          </p>
+        </article>
 
-            <div class="info-card">
-                <h3>Student Leadership</h3>
-                <p>
-                    Previous school leadership experience and
-                    currently serving as a Class Representative.
-                </p>
-            </div>
+        <article class="about-card glass-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+          <h3>What I Value</h3>
+          <p>
+            Discipline, curiosity, responsibility, fairness, teamwork and
+            continuous improvement are values I aim to apply in my studies,
+            leadership responsibilities and everyday life.
+          </p>
+        </article>
+      </div>
+    </section>
 
-            <div class="info-card">
-                <h3>Cricket</h3>
-                <p>
-                    Aspiring leg-spin bowling all-rounder.
-                    Developing skills in bowling, batting,
-                    fielding and teamwork.
-                </p>
-            </div>
-        </section>
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">MY LEARNING JOURNEY</p>
+          <h2>Education & <span class="gradient-text">Interests</span></h2>
+          <p>Building a strong foundation while exploring different fields.</p>
+        </div>
 
-        <section id="contact" class="section">
-            <p class="eyebrow">CONNECT</p>
-            <h2>Professional Profiles</h2>
+        <div class="education-card glass-card reveal">
+          <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <span class="small-label">CURRENT EDUCATION</span>
+            <h3>Class 11 · Science</h3>
+            <p class="accent-text">Adarsh Madhyamik Vidyalaya</p>
+            <p>Nepalgunj, Nepal</p>
+            <p class="muted">Studying science with a focus on building understanding and problem-solving ability.</p>
+          </div>
+        </div>
 
-            <p>Find my learning journey and projects online.</p>
+        <div class="interest-grid">
+          <div class="interest-item reveal"><i class="fa-solid fa-square-root-variable"></i><span>Mathematics</span></div>
+          <div class="interest-item reveal"><i class="fa-solid fa-atom"></i><span>Physics</span></div>
+          <div class="interest-item reveal"><i class="fa-solid fa-flask"></i><span>Chemistry</span></div>
+          <div class="interest-item reveal"><i class="fa-solid fa-laptop-code"></i><span>Computer Science</span></div>
+          <div class="interest-item reveal"><i class="fa-solid fa-brain"></i><span>Artificial Intelligence</span></div>
+          <div class="interest-item reveal"><i class="fa-solid fa-rocket"></i><span>Innovation</span></div>
+        </div>
+      </div>
+    </section>
 
-            <div class="social-links">
-                <a href="#" target="_blank">LinkedIn</a>
-                <a href="#" target="_blank">GitHub</a>
-            </div>
-        </section>
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">RESPONSIBILITY & PARTICIPATION</p>
+        <h2>Leadership & <span class="gradient-text">Experience</span></h2>
+        <p>Experiences that have helped me develop responsibility and teamwork.</p>
+      </div>
 
-    </main>
+      <div class="experience-grid">
+        <article class="experience-card glass-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-people-group"></i></div>
+          <span class="small-label">STUDENT LEADERSHIP</span>
+          <h3>Class Representative</h3>
+          <p>Serving as a Class Representative in Class 11, helping communicate between students and teachers and supporting a fair, organised classroom environment.</p>
+        </article>
 
-    <footer>
-        <p>© 2026 Nishan B.C. · Personal Portfolio</p>
-        <p>Building knowledge. Creating possibilities.</p>
-    </footer>
-    <script src="script.js"></script>
+        <article class="experience-card glass-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-flag"></i></div>
+          <span class="small-label">PREVIOUS EXPERIENCE</span>
+          <h3>School Leadership</h3>
+          <p>Previously served in school leadership roles, including school captain and school president. These responsibilities helped me learn communication, coordination and accountability.</p>
+        </article>
+
+        <article class="experience-card glass-card reveal">
+          <div class="card-icon"><i class="fa-solid fa-medal"></i></div>
+          <span class="small-label">NCC PARTICIPATION</span>
+          <h3>Nepal Army NCC Programme</h3>
+          <p>Participated in an NCC leadership programme and achieved second place, as reported by me. Supporting certificate or official recognition can be added later.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">IDEAS INTO ACTION</p>
+          <h2>Projects & <span class="gradient-text">Exploration</span></h2>
+          <p>A place to document what I build, learn and explore.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card glass-card reveal">
+            <div class="project-top"><i class="fa-solid fa-globe"></i><span class="project-status">Building</span></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A personal website to present my learning journey, experience, interests and future work.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-top"><i class="fa-solid fa-microchip"></i><span class="project-status">Exploring</span></div>
+            <h3>Technology & Innovation</h3>
+            <p>Exploring ideas related to computer science, artificial intelligence, digital systems and practical problem-solving.</p>
+            <div class="project-tags"><span>Technology</span><span>Research</span><span>Ideas</span></div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-top"><i class="fa-solid fa-hands-holding-circle"></i><span class="project-status">Planning</span></div>
+            <h3>Community Initiative</h3>
+            <p>Exploring a community-focused idea around volunteering, environmental awareness and helping people and animals.</p>
+            <div class="project-tags"><span>Community</span><span>Volunteering</span><span>Planning</span></div>
+          </article>
+        </div>
+        <p class="section-note reveal">Project descriptions reflect current development or exploration, not completed results.</p>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section container" id="achievements">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MILESTONES</p>
+        <h2>Achievements & <span class="gradient-text">Recognition</span></h2>
+        <p>Recognising progress, participation and responsibilities.</p>
+      </div>
+
+      <div class="achievement-list">
+        <article class="achievement-card glass-card reveal">
+          <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
+          <div>
+            <span class="small-label">NCC · LEADERSHIP PROGRAMME</span>
+            <h3>Second Place</h3>
+            <p>Second place in a Nepal Army NCC leadership programme, according to my personal record. Official certificate details can be added when available.</p>
+          </div>
+        </article>
+
+        <article class="achievement-card glass-card reveal">
+          <div class="achievement-icon"><i class="fa-solid fa-star"></i></div>
+          <div>
+            <span class="small-label">STUDENT LEADERSHIP</span>
+            <h3>School Captain & School President</h3>
+            <p>Held student leadership responsibilities during school years.</p>
+          </div>
+        </article>
+
+        <article class="achievement-card glass-card reveal">
+          <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+          <div>
+            <span class="small-label">DOCUMENTATION</span>
+            <h3>Certificates & Recognition</h3>
+            <p>Certificates and supporting documents will be added to this section as they become available.</p>
+            <span class="project-status">Coming later</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CRICKET -->
+    <section class="section section-alt" id="cricket">
+      <div class="container cricket-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">BEYOND THE CLASSROOM</p>
+          <h2>My Cricket <span class="gradient-text">Journey</span></h2>
+          <p>
+            Cricket is an important part of my personal development.
+            I am an aspiring leg-spin bowling all-rounder, working to improve
+            my bowling, batting, fielding and understanding of the game.
+          </p>
+        </div>
+        <div class="cricket-card glass-card reveal">
+          <div class="cricket-symbol"><i class="fa-solid fa-baseball"></i></div>
+          <h3>Leg-spin Bowling All-rounder</h3>
+          <p>Focused on skill development, consistency, match awareness and disciplined practice.</p>
+          <div class="project-tags"><span>Leg Spin</span><span>Batting</span><span>Fielding</span><span>Discipline</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have an idea or want to <span class="gradient-text">connect?</span></h2>
+        <p>I'm open to meaningful conversations, learning opportunities, collaboration and new ideas.</p>
+
+        <a class="button button-primary email-button" href="mailto:xettrynishan27@gmail.com">
+          <i class="fa-regular fa-envelope"></i> Send me an email
+        </a>
+
+        <div class="social-links contact-socials">
+          <a href="https://www.linkedin.com/in/nishan-bc-160337456" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/__nishann27/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/19oyqKW1mu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://github.com/nishanbc" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top">NISHAN<span>.</span></a>
+      <p>Designed and developed by Nishan B.C.</p>
+      <p>© <span id="year"></span> Nishan B.C. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
 </body>
-</body>
-          </html>
-  
+</html>
